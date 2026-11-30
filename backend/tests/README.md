@@ -1,0 +1,1 @@
+Add API and safety regression tests here. Minimum cases: cross-session access denied; no memory saved without consent; document prompt injection remains untrusted; unsupported medical certainty is not presented as verified.

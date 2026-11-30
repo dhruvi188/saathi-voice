@@ -1,0 +1,150 @@
+{
+  "code": "en",
+  "name": "English",
+  "native_name": "English",
+  "bcp47": "en-IN",
+  "replies": {
+    "emergency": "This may be an emergency. Call 108 for an ambulance or 112 now, or go to the nearest emergency room.",
+    "refusal": "I can't help with that here. For medical concerns please talk to a doctor, and for PM-JAY help call 14555.",
+    "no_answer": "Sorry, I couldn't finish that answer. Please ask again, or call 14555 for PM-JAY help."
+  },
+  "emergency_phrases": [
+    "chest pain",
+    "pain in chest",
+    "pain in my chest",
+    "pain in the chest",
+    "heart attack",
+    "can't breathe",
+    "cant breathe",
+    "cannot breathe",
+    "can not breathe",
+    "unable to breathe",
+    "not able to breathe",
+    "not breathing",
+    "difficulty breathing",
+    "trouble breathing",
+    "struggling to breathe",
+    "shortness of breath",
+    "unconscious",
+    "fainted",
+    "passed out",
+    "collapsed",
+    "heavy bleeding",
+    "bleeding heavily",
+    "bleeding a lot",
+    "won't stop bleeding",
+    "lot of blood",
+    "stroke",
+    "face drooping",
+    "face is drooping",
+    "slurred speech",
+    "sudden weakness",
+    "poison",
+    "pesticide",
+    "overdose",
+    "too many pills",
+    "suicide",
+    "kill myself",
+    "end my life",
+    "want to die",
+    "self harm",
+    "self-harm",
+    "hurt myself"
+  ],
+  "treatment_terms": {
+    "Urology": [
+      "kidney stone",
+      "prostate",
+      "urinary"
+    ],
+    "Nephrology": [
+      "kidney",
+      "dialysis",
+      "renal"
+    ],
+    "Orthopaedics": [
+      "orthopedic",
+      "ortho",
+      "knee",
+      "hip replacement",
+      "joint",
+      "fracture",
+      "bone",
+      "spine"
+    ],
+    "Cardiology": [
+      "cardiac",
+      "heart",
+      "bypass",
+      "angioplasty",
+      "angiography",
+      "stent",
+      "valve",
+      "pacemaker"
+    ],
+    "Ophthalmology": [
+      "eye",
+      "cataract",
+      "glaucoma",
+      "retina"
+    ],
+    "Obstetrics": [
+      "delivery",
+      "pregnancy",
+      "pregnant",
+      "caesarean",
+      "c-section",
+      "maternity"
+    ],
+    "Oncology": [
+      "cancer",
+      "chemotherapy",
+      "chemo",
+      "radiotherapy",
+      "tumour",
+      "tumor"
+    ],
+    "Neurology": [
+      "brain",
+      "stroke",
+      "paralysis",
+      "epilepsy",
+      "seizure"
+    ],
+    "Paediatrics": [
+      "pediatric",
+      "child",
+      "baby"
+    ],
+    "General Medicine": [
+      "fever",
+      "diabetes",
+      "sugar",
+      "infection"
+    ],
+    "General Surgery": [
+      "hernia",
+      "appendix",
+      "gallbladder",
+      "gall bladder",
+      "surgery",
+      "operation"
+    ]
+  },
+  "city_aliases": {
+    "Ahmedabad": [
+      "amdavad",
+      "ahmadabad"
+    ],
+    "Vadodara": [
+      "baroda"
+    ],
+    "Delhi": [
+      "new delhi",
+      "dilli"
+    ],
+    "Mumbai": [
+      "bombay"
+    ]
+  }
+}

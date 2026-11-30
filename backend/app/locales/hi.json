@@ -1,0 +1,138 @@
+{
+  "code": "hi",
+  "name": "Hindi",
+  "native_name": "हिन्दी",
+  "bcp47": "hi-IN",
+  "replies": {
+    "emergency": "यह इमरजेंसी हो सकती है। अभी एम्बुलेंस के लिए 108 या 112 पर कॉल करें, या नज़दीकी इमरजेंसी विभाग में जाएँ।",
+    "refusal": "मैं यहाँ इसमें मदद नहीं कर सकता। इलाज के सवालों के लिए डॉक्टर से बात करें, और PM-JAY की मदद के लिए 14555 पर कॉल करें।",
+    "no_answer": "माफ़ कीजिए, मैं जवाब पूरा नहीं कर पाया। कृपया फिर से पूछें, या PM-JAY मदद के लिए 14555 पर कॉल करें।"
+  },
+  "emergency_phrases": [
+    "सीने में दर्द",
+    "छाती में दर्द",
+    "दिल का दौरा",
+    "सांस नहीं",
+    "साँस नहीं",
+    "सांस लेने में",
+    "साँस लेने में",
+    "बेहोश",
+    "बहुत खून",
+    "खून बह",
+    "खून नहीं रुक",
+    "लकवा मार",
+    "लकवा पड़",
+    "स्ट्रोक",
+    "ज़हर",
+    "जहर खा",
+    "जहर पी",
+    "कीटनाशक",
+    "आत्महत्या",
+    "मरना चाहता",
+    "मरना चाहती",
+    "खुद को नुकसान",
+    "seene mein dard",
+    "seene me dard",
+    "sine me dard",
+    "chhati mein dard",
+    "chhati me dard",
+    "chati me dard",
+    "dil ka daura",
+    "saans nahi",
+    "sans nahi",
+    "saans lene mein",
+    "saans lene me",
+    "sans lene me",
+    "behosh",
+    "bahut khoon",
+    "khoon beh",
+    "khoon nahi ruk",
+    "lakwa mar",
+    "lakwa pad",
+    "zehar",
+    "zeher",
+    "jahar",
+    "aatmahatya",
+    "atmahatya",
+    "khudkushi",
+    "marna chahta",
+    "marna chahti"
+  ],
+  "treatment_terms": {
+    "Urology": [
+      "पथरी"
+    ],
+    "Nephrology": [
+      "किडनी",
+      "गुर्दा",
+      "डायलिसिस"
+    ],
+    "Orthopaedics": [
+      "घुटना",
+      "घुटने",
+      "हड्डी",
+      "ghutna",
+      "ghutne",
+      "haddi"
+    ],
+    "Cardiology": [
+      "हृदय",
+      "हार्ट",
+      "दिल"
+    ],
+    "Ophthalmology": [
+      "motiyabind",
+      "मोतियाबिंद",
+      "आंख",
+      "आँख"
+    ],
+    "Obstetrics": [
+      "prasav",
+      "प्रसव",
+      "डिलीवरी",
+      "गर्भावस्था"
+    ],
+    "Oncology": [
+      "कैंसर",
+      "कीमोथेरेपी"
+    ],
+    "Neurology": [
+      "लकवा",
+      "दिमाग"
+    ],
+    "Paediatrics": [
+      "बच्चा",
+      "बच्चे"
+    ],
+    "General Medicine": [
+      "बुखार"
+    ],
+    "General Surgery": [
+      "ऑपरेशन"
+    ]
+  },
+  "city_aliases": {
+    "Ahmedabad": [
+      "अहमदाबाद"
+    ],
+    "Rajkot": [
+      "राजकोट"
+    ],
+    "Surat": [
+      "सूरत"
+    ],
+    "Vadodara": [
+      "वडोदरा",
+      "बड़ौदा"
+    ],
+    "Delhi": [
+      "दिल्ली"
+    ],
+    "Mumbai": [
+      "मुंबई"
+    ],
+    "Patna": [
+      "पटना"
+    ]
+  }
+}
